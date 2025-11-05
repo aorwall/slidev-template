@@ -1,0 +1,10 @@
+# This directory is for organizing slides into multiple files
+#
+# For large presentations, you can split slides into separate .md files
+# and import them in slides.md using:
+#
+# ---
+# src: ./pages/your-section.md
+# ---
+#
+# Learn more: https://sli.dev/guide/syntax.html#importing-slides
